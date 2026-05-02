@@ -1,4 +1,4 @@
-1: Ethical Business Plan (minimum 1500 words FOR section C + words for section A&B)
+### 1: Ethical Business Plan (minimum 1500 words FOR section C + words for section A&B)
 
 Business name: Cork Board
 

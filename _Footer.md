@@ -3,6 +3,8 @@
 Business name: Cork Board
 
 1.B.1 Goals: what are the goals? 
+
+
 [Cork Board] is a social media platform that aims to be an environment for users to freely express themselves, make connections with other users, and enjoy themselves all while focusing on user safety and privacy.
 
 

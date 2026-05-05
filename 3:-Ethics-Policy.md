@@ -1,3 +1,5 @@
+3: Ethics Policy 
+
 3.A. Core Items - Enumerate the core items in your ethics policy and give details of each policy item and its meaning.
 
 Privacy: A concern in modern technology has been the lack of privacy, or lack of transparency about who has access to your personal information, and how it is being used without your consent. An example of the mishandling of data happened on one of the biggest tech platforms, Facebook. It was discovered in 2018 that an external company, Cambridge Analytica, had been gathering data from millions of Facebook users to be used for political and psychological profiling [4]. Users had not been given an option to consent to this data harvesting. Rightfully so, it had become a scandal that raised awareness of the lack of privacy on social media sites. 
@@ -12,4 +14,5 @@ Security: Social media as seen in Facebook’s involvement in Ethiopia's Tigray 
 3.B. Board 
 
 Meredith Whittaker is the president of the Signal Foundation. She founded Google Open Research which collaborated with academic communities on issues related to net neutrality measurement, privacy, and security.
+
 Ruha Benjamin is a  sociologist and professor in the Department of African American Studies at Princeton University. She focuses on how technology affects social inequality, uncovering how algorithms include or tend to muffle voices.
